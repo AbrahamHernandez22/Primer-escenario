@@ -3,11 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\unity\\InteractiveApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4BE2BD99-5C3A-6F63-6779-681775D1C0C5}|Assembly-CSharp.csproj|c:\\users\\usuario\\desktop\\unity\\interactiveapp\\assets\\adelante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BE2BD99-5C3A-6F63-6779-681775D1C0C5}|Assembly-CSharp.csproj|solutionrelative:assets\\adelante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BE2BD99-5C3A-6F63-6779-681775D1C0C5}|Assembly-CSharp.csproj|c:\\users\\usuario\\desktop\\unity\\interactiveapp\\assets\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BE2BD99-5C3A-6F63-6779-681775D1C0C5}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\Desktop\\unity\\InteractiveApp\\assets\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BE2BD99-5C3A-6F63-6779-681775D1C0C5}|Assembly-CSharp.csproj|solutionrelative:assets\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -39,25 +35,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "adelante.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\unity\\InteractiveApp\\Assets\\adelante.cs",
-              "RelativeDocumentMoniker": "Assets\\adelante.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Desktop\\unity\\InteractiveApp\\Assets\\adelante.cs",
-              "RelativeToolTip": "Assets\\adelante.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-11T23:21:13.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "SceneController.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\unity\\InteractiveApp\\Assets\\SceneController.cs",
               "RelativeDocumentMoniker": "Assets\\SceneController.cs",
               "ToolTip": "C:\\Users\\Usuario\\Desktop\\unity\\InteractiveApp\\Assets\\SceneController.cs",
               "RelativeToolTip": "Assets\\SceneController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-11T21:01:53.52Z",
               "EditorCaption": ""
